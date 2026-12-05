@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dein Farbcode – kostenlos in 30 Sekunden | an-cs</title>
+<meta name="description" content="Welche Farbe hat deine Persönlichkeit? Berechne kostenlos deinen Farbcode aus Numerologie und Astrologie – und entdecke, welches Zentrum dich antreibt.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="img/logo-mark.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar"></div>
+<header><div class="wrap"><nav>
+  <a class="logo" href="index.html"><img src="img/logo-mark.svg" alt="">an<span>·</span>cs</a>
+  <ul>
+    <li><a href="index.html">Colourology</a></li>
+    <li class="hide"><a href="index.html#angebote">Angebote</a></li>
+    <li><a href="ueber-mich.html">Über mich</a></li>
+    <li><a href="farbcode.html" class="cta">Dein Farbcode</a></li>
+  </ul>
+</nav></div></header>
+
+<main>
+<section class="hero" style="padding-bottom:60px">
+  <div class="wrap">
+    <div class="motto">Kostenlos · 30 Sekunden · ohne Anmeldung</div>
+    <h1>Welche Farbe hat deine <em>Brille</em>?</h1>
+    <p>Jeder Mensch betrachtet das Leben durch eine eigene Tönung. Gib dein Geburtsdatum ein und entdecke deinen Code, deine Grundfarbe, dein Zentrum und deine Ebene – und die Fragen, die genau jetzt zu dir passen.</p>
+
+    <div class="calc" id="rechner">
+      <label for="gd">Dein Geburtsdatum</label>
+      <input type="date" id="gd" min="1900-01-01" max="2026-12-31">
+      <button class="btn big" id="go" type="button">Farbcode enthüllen</button>
+      <small>🔒 Die Berechnung läuft ausschließlich in deinem Browser. Dein Geburtsdatum wird nicht gespeichert und nicht übertragen.</small>
+    </div>
+  </div>
+</section>
+
+<section id="result" style="padding-top:0">
+  <div class="wrap">
+    <div class="res-head">
+      <div class="orb" id="orb"></div>
+      <div class="kicker">Dein Farbfeld</div>
+      <h3 id="r-title"></h3>
+      <div class="chips" id="r-chips"></div>
+      <p class="calcway" id="r-way"></p>
+    </div>
+    <div class="card">
+      <p id="r-text" style="color:var(--ink);font-size:1.05rem"></p>
+      <h3 style="margin-top:26px;font-size:1.2rem">Drei Fragen an dich</h3>
+      <ul class="qs" id="r-qs"></ul>
+      <p style="font-size:.9rem;color:var(--muted)">Lies die Fragen langsam. Bei welcher spürst du eine Reaktion – Zustimmung, Widerstand oder ein leises „Hm“? Genau dort beginnt die Arbeit.</p>
+    </div>
+
+    <div class="locked">
+      <h4>Das ist die Grundfarbe. Noch nicht das Spektrum.</h4>
+      <p style="color:var(--muted);margin-bottom:12px">Was dein Code allein noch nicht verrät:</p>
+      <ul>
+        <li>Was die einzelnen Stufen deines Codes erzählen – und wo sie einander widersprechen</li>
+        <li>Welches Gepäck Menschen mit deinem Code typischerweise tragen</li>
+        <li>Die Tönung deiner Brille: die astrologische Konstellation deiner Geburt</li>
+      </ul>
+    </div>
+    <div class="center" style="margin-top:36px">
+      <a class="btn big" href="#gespraech">Mein kostenloses Farbcode-Gespräch sichern</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="gespraech">
+  <div class="wrap">
+    <div class="center">
+      <div class="kicker">Der nächste Schritt</div>
+      <h2>Das kostenlose Farbcode-Gespräch</h2>
+      <p class="lead">15 Minuten, live per Video. Wir schauen gemeinsam auf deinen Farbcode – und darauf, was er über deine aktuelle Situation erzählt.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="num">1</div><h3>Deine Struktur, gedeutet</h3><p>Wir lesen deinen Code Schicht für Schicht – und schauen, was deiner Kodierung zugrunde liegt.</p></div>
+      <div class="card"><div class="num">2</div><h3>Was deiner Farbe zugrunde liegt</h3><p>Woher deine Grundfarbe kommt und wie sie sich zeigt – in Entscheidungen, Beziehungen und Konflikten.</p></div>
+      <div class="card"><div class="num">3</div><h3>Ein klarer nächster Schritt</h3><p>Du gehst mit einer konkreten Frage oder Erkenntnis raus, die du sofort nutzen kannst – ob wir weiterarbeiten oder nicht.</p></div>
+    </div>
+    <div class="center" style="margin-top:44px">
+      <a class="btn big" id="mailcta" href="mailto:hello@an-cs.de?subject=Mein%20kostenloses%20Farbcode-Gespr%C3%A4ch">Jetzt Gespräch anfragen</a>
+      <p style="color:var(--muted);font-size:.92rem;margin-top:16px">Kostenlos · unverbindlich · kein Verkaufsdruck<br>Da ich jedes Gespräch persönlich führe, ist die Zahl der Termine pro Woche begrenzt.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <img class="photo round" src="img/christopher-rund.jpg" alt="Christopher Stass" width="600" height="600" loading="lazy">
+    <div>
+      <div class="kicker">Wer dir gegenübersitzt</div>
+      <h2>Ein Biologe, der versucht hat, die Zahlen zu widerlegen</h2>
+      <p class="lead">Ich habe Biologie studiert, weil ich verstehen wollte, wie ein Baum lebt – und dabei gelernt, dass nichts für sich allein existiert. Als mir die Numerologie begegnete, war ich skeptisch und versuchte jahrelang, ihre Muster zu widerlegen. Aus Skepsis wurde Staunen.</p>
+      <p class="lead">Deshalb mache ich das Erstgespräch kostenlos: Du sollst nichts glauben, sondern selbst erleben, ob du dich wiedererkennst.</p>
+      <a href="ueber-mich.html">Mehr über mich →</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap narrow">
+    <div class="kicker">Vielleicht fragst du dich …</div>
+    <h2>Bevor du schreibst</h2>
+    <details><summary>„Ist das nicht nur ein verstecktes Verkaufsgespräch?“</summary><p>Nein. Die 15 Minuten gehören dir und deinem Farbcode. Wenn du danach mehr willst, sag es mir. Wenn nicht, ist das völlig in Ordnung – du gehst trotzdem mit einer Erkenntnis raus.</p></details>
+    <details><summary>„Ich glaube eigentlich nicht an so etwas.“</summary><p>Musst du auch nicht. Betrachte es als Experiment: Du prüfst, was du wiedererkennst, und verwirfst den Rest. Kritische Menschen sind mir die liebsten Gesprächspartner.</p></details>
+    <details><summary>„Was brauche ich für das Gespräch?“</summary><p>Dein Geburtsdatum, 15 Minuten Ruhe und eine Videoverbindung. Wenn du Geburtszeit und -ort kennst, bring sie gern mit – ebenso die Quersummen deiner Eltern und Geschwister.</p></details>
+  </div>
+</section>
+
+<section class="dark center">
+  <div class="wrap">
+    <h2>Deine Farbe kennst du jetzt. Willst du wissen, was sie bedeutet?</h2>
+    <p class="lead">15 Minuten. Kostenlos. Ein klarer nächster Schritt.</p>
+    <a class="btn big" href="#gespraech">Farbcode-Gespräch anfragen</a>
+  </div>
+</section>
+
+<section style="padding:40px 0">
+  <div class="wrap"><p class="note">Der Farbcode ist ein symbolisches Reflexionswerkzeug auf Basis von Numerologie und Astrologie – keine wissenschaftlich validierte Persönlichkeitsdiagnostik und keine Heilbehandlung.</p></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 an-cs · all I are we</span>
+  <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></span>
+</div></footer>
+
+<script>
+const F={
+1:{c:"#d7263d",n:"Rot – Impuls",z:"Bauch (Instinkt)",t:"Rot ist die Farbe des Anfangs. Hier sitzt die Kraft, etwas Eigenes in die Welt zu bringen, unabhängig zu sein und voranzugehen. Die Kehrseite: der Drang, alles allein schaffen zu müssen.",q:["Wo gehst du voran, obwohl du dir eigentlich Begleitung wünschst?","Was würdest du beginnen, wenn du nicht der oder die Erste sein müsstest?","Wann hast du zuletzt um Hilfe gebeten – und wie hat es sich angefühlt?"]},
+2:{c:"#f46036",n:"Orange – Begegnung",z:"Herz (Gefühl)",t:"Orange ist die Farbe des Dazwischen: Ich, Du, Wir. Hier liegt ein feines Gespür für andere, für Harmonie und Zusammenarbeit. Die Kehrseite: sich selbst im Anderen zu verlieren.",q:["Wo spürst du, was andere brauchen – aber nicht, was du selbst brauchst?","Welchen Konflikt vermeidest du gerade, um den Frieden zu wahren?","Wer wärst du in einer Beziehung, in der du nichts ausgleichen musst?"]},
+3:{c:"#f9a03f",n:"Bernstein – Ausdruck",z:"Herz (Gefühl)",t:"Bernstein ist die Farbe des Ausdrucks: Kreativität, Kommunikation, Lebensfreude. Hier will etwas gesehen und geteilt werden. Die Kehrseite: die Sorge, nur für das gemocht zu werden, was man zeigt.",q:["Was zeigst du der Welt – und was hältst du zurück?","Wann warst du zuletzt kreativ, ohne dass es jemand sehen sollte?","Welche Anerkennung suchst du – und von wem eigentlich?"]},
+4:{c:"#e8c228",n:"Gelb – Form",z:"Herz (Gefühl)",t:"Gelb ist die Farbe der Form: Ordnung, Verlässlichkeit, Fundament. Hier entsteht Sicherheit durch Struktur. Die Kehrseite: Gefühle in Regeln zu übersetzen, statt sie zu fühlen.",q:["Welche Struktur in deinem Leben trägt dich – und welche hält dich fest?","Was passiert in dir, wenn ein Plan nicht aufgeht?","Wofür arbeitest du so hart – und was willst du damit eigentlich fühlen?"]},
+5:{c:"#6fae3a",n:"Grün – Bewegung",z:"Kopf (Verstand)",t:"Grün ist die Farbe der Bewegung: Neugier, Freiheit, Wandel. Hier will alles erkundet und erfahren werden. Die Kehrseite: weiterzuziehen, bevor etwas wirklich tief werden kann.",q:["Wovor läufst du weg, wenn du Neues suchst?","Was würde Tiefe in deinem Leben bedeuten – statt noch mehr Weite?","Welche Verpflichtung könnte dich freier machen statt enger?"]},
+6:{c:"#1fa3a3",n:"Türkis – Verantwortung",z:"Kopf (Verstand)",t:"Türkis ist die Farbe der Fürsorge mit Verstand: Verantwortung, Gerechtigkeit, Harmonie im System. Hier wird für andere mitgedacht. Die Kehrseite: die Last, für alles zuständig zu sein.",q:["Für wen trägst du Verantwortung, die eigentlich nicht deine ist?","Was würde passieren, wenn du einmal nicht perfekt vorsorgst?","Wem vertraust du wirklich – und warum?"]},
+7:{c:"#2e6fd8",n:"Blau – Tiefe",z:"Kopf (Verstand)",t:"Blau ist die Farbe der Tiefe: Analyse, Erkenntnis, Suche nach Wahrheit. Hier wird verstanden, bevor gehandelt wird. Die Kehrseite: im Denken zu bleiben, wo das Erleben wartet.",q:["Was hast du längst verstanden, aber noch nicht gelebt?","Wo nutzt du Wissen als Schutz vor Nähe?","Welche Frage stellst du dir seit Jahren – und was hält dich von der Antwort ab?"]},
+8:{c:"#3b3fb0",n:"Indigo – Kraft",z:"Bauch (Instinkt)",t:"Indigo ist die Farbe der Kraft: Durchsetzung, Fülle, Gestaltung in der materiellen Welt. Hier wird Wirkung erzeugt. Die Kehrseite: Stärke zu zeigen, wo Verletzlichkeit gefragt wäre.",q:["Wo setzt du Kraft ein, wo Weichheit mehr bewirken würde?","Was bedeutet Erfolg für dich – jenseits dessen, was man sehen kann?","Wem zeigst du, dass du auch verletzlich bist?"]},
+9:{c:"#8a3fd0",n:"Violett – Einheit",z:"Bauch (Instinkt)",t:"Violett ist die Farbe der Vollendung: Mitgefühl, Weitblick, Verbundenheit mit dem Ganzen. Hier schließt sich der Kreis zum Rot – Ende und Neubeginn zugleich. Die Kehrseite: sich für das Große aufzulösen und das Eigene zu vergessen.",q:["Was musst du loslassen, damit etwas Neues beginnen kann?","Wo gibst du dich für das Ganze auf – und was fehlt dir dabei?","Was bedeutet „all I are we“ für dich ganz konkret im Alltag?"]}
+};
+const P={1:'Form',4:'Form',7:'Form',2:'Fluss',5:'Fluss',8:'Fluss',3:'Feld',6:'Feld',9:'Feld'};
+const M={11:"Meisterzahl 11 – die Grundfarbe in erhöhter Intensität: Intuition und Inspiration.",22:"Meisterzahl 22 – die Grundfarbe in erhöhter Intensität: der Baumeister, der Visionen Form gibt.",33:"Meisterzahl 33 – die Grundfarbe in erhöhter Intensität: dienende Liebe und Lehre."};
+function qs(n){return String(n).split("").reduce((a,b)=>a+ +b,0)}
+function red(n,keep){while(n>9&&!(keep&&(n===11||n===22||n===33)))n=qs(n);return n}
+function sun(m,d){const s=[["Steinbock","Erde",1,19],["Wassermann","Luft",2,18],["Fische","Wasser",3,20],["Widder","Feuer",4,19],["Stier","Erde",5,20],["Zwillinge","Luft",6,20],["Krebs","Wasser",7,22],["Löwe","Feuer",8,22],["Jungfrau","Erde",9,22],["Waage","Luft",10,22],["Skorpion","Wasser",11,21],["Schütze","Feuer",12,21]];
+ const i=m-1;const x=s[i];if(d<=x[3])return x;return s[(i+1)%12]}
+document.getElementById("go").addEventListener("click",()=>{
+ const v=document.getElementById("gd").value;if(!v){alert("Bitte gib dein Geburtsdatum ein.");return}
+ const [y,m,d]=v.split("-").map(Number);
+ let c=qs(v.replace(/-/g,""));const chain=[c];while(c>9){c=qs(c);chain.push(c)}
+ const base=c;const lz=chain.find(x=>x===11||x===22||x===33)||base;const f=F[base];
+ const s=sun(m,d);const ny=new Date().getMonth()===11?new Date().getFullYear()+1:new Date().getFullYear();
+ const py=red(qs(""+d+m+ny),false);
+ document.getElementById("orb").style.background=`radial-gradient(circle at 35% 35%,#fff8,${f.c} 45%,${f.c})`;
+ document.getElementById("r-title").textContent=f.n;
+ document.getElementById("r-chips").innerHTML=`<span class="chip">Code ${chain.join(' / ')}</span><span class="chip">Zentrum: ${f.z}</span><span class="chip">Ebene: ${P[base]}</span><span class="chip">Sonne in ${s[0]} · ${s[1]}</span>`;
+ const dg=(String(d).padStart(2,"0")+String(m).padStart(2,"0")+y).split("");let way=dg.join(" + ")+" = "+chain[0];for(let i=1;i<chain.length;i++){way+="  →  "+String(chain[i-1]).split("").join(" + ")+" = "+chain[i]}
+ document.getElementById("r-way").textContent="So entsteht dein Code: "+way;
+ document.getElementById("r-text").textContent=f.t+(M[lz]?" "+M[lz]:"");
+ document.getElementById("r-qs").innerHTML=f.q.map(q=>`<li>${q}</li>`).join("");
+ document.getElementById("mailcta").href="mailto:hello@an-cs.de?subject="+encodeURIComponent("Mein kostenloses Farbcode-Gespräch")+"&body="+encodeURIComponent(`Hallo,\n\nmein Farbfeld ist ${f.n} (Code ${chain.join(' / ')}). Ich hätte gern ein kostenloses Farbcode-Gespräch.\n\nMögliche Zeiten:\n\nViele Grüße\n`);
+ const r=document.getElementById("result");r.style.display="block";r.scrollIntoView({behavior:"smooth"});
+});
+</script>
+</body>
+</html>
