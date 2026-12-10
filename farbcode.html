@@ -7,18 +7,17 @@
 <meta name="description" content="Welche Farbe hat deine Persönlichkeit? Berechne kostenlos deinen Farbcode aus Numerologie und Astrologie – und entdecke, welches Zentrum dich antreibt.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="icon" href="img/logo-mark.png" type="image/png">
+<link rel="alternate" hreflang="en" href="en/colour-code.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="bar"></div>
 <header><div class="wrap"><nav>
   <a class="logo" href="index.html"><img src="img/logo-mark.svg" alt="">an<span>·</span>cs</a>
-  <ul>
-    <li><a href="index.html">Colourology</a></li>
-    <li class="hide"><a href="index.html#angebote">Angebote</a></li>
-    <li><a href="ueber-mich.html">Über mich</a></li>
-    <li><a href="farbcode.html" class="cta">Dein Farbcode</a></li>
-  </ul>
+  <input type="checkbox" id="nt" class="nt" aria-hidden="true">
+  <ul class="menu"><li><a href="index.html">Colourology</a></li><li><a href="index.html#angebote">Angebote</a></li><li><a href="ueber-mich.html">Über mich</a></li><li><a href="farbcode.html" class="cta">Dein Farbcode</a></li></ul>
+  <a class="lang" href="en/colour-code.html" hreflang="en" title="English version">EN</a>
+  <label for="nt" class="burger" aria-label="Menü"><span></span><span></span><span></span></label>
 </nav></div></header>
 
 <main>
@@ -64,6 +63,24 @@
     </div>
     <div class="center" style="margin-top:36px">
       <a class="btn big" href="#gespraech">Mein kostenloses Farbcode-Gespräch sichern</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center"><div class="kicker">Stimmen</div></div>
+    <div class="testi">
+      <div class="qmark">“</div>
+      <p class="hl">„Das hat mich tatsächlich wieder ein Stück zum Nachdenken gebracht – ins Positive, wie mein Weg jetzt weitergeht.“</p>
+      <div class="full">
+      <p>„Ich fand, das hast du mega geil gemacht. Es ist sehr interessant gewesen, wie du die Nummern beschrieben hast – welche Zahl für was bestimmt ist. Ich habe ja auch schon viel gewusst, aber auch einige Dinge, die du mir erzählt hast, beziehungsweise sehr viele Dinge, die ich nicht wusste, welche einzelnen Nummern das beinhalten und was die dir sagen und so weiter.</p>
+      <p>Das hat mich tatsächlich wieder ein Stück zum Nachdenken gebracht, ins Positive, wie mein Weg jetzt weitergeht, weil man merkt, dass das, was meine Bestimmung ist, auch wiederum darauf zutrifft, was du mir gesagt hast.</p>
+      <p>Ich bin auch froh, dass ich dich als Mensch jetzt kennengelernt habe, und ich hoffe, dass wir uns bald mal persönlich kennenlernen.“</p>
+      </div>
+      <div class="who">Niklas<span>31 / 4</span></div>
+      <p class="consent">Stimmen werden nur mit ausdrücklicher Einwilligung der jeweiligen Person veröffentlicht.</p>
+      
     </div>
   </div>
 </section>
@@ -130,15 +147,15 @@
 
 <script>
 const F={
-1:{c:"#d7263d",n:"Rot – Impuls",z:"Bauch (Instinkt)",t:"Rot ist die Farbe des Anfangs. Hier sitzt die Kraft, etwas Eigenes in die Welt zu bringen, unabhängig zu sein und voranzugehen. Die Kehrseite: der Drang, alles allein schaffen zu müssen.",q:["Wo gehst du voran, obwohl du dir eigentlich Begleitung wünschst?","Was würdest du beginnen, wenn du nicht der oder die Erste sein müsstest?","Wann hast du zuletzt um Hilfe gebeten – und wie hat es sich angefühlt?"]},
-2:{c:"#f46036",n:"Orange – Begegnung",z:"Herz (Gefühl)",t:"Orange ist die Farbe des Dazwischen: Ich, Du, Wir. Hier liegt ein feines Gespür für andere, für Harmonie und Zusammenarbeit. Die Kehrseite: sich selbst im Anderen zu verlieren.",q:["Wo spürst du, was andere brauchen – aber nicht, was du selbst brauchst?","Welchen Konflikt vermeidest du gerade, um den Frieden zu wahren?","Wer wärst du in einer Beziehung, in der du nichts ausgleichen musst?"]},
-3:{c:"#f9a03f",n:"Bernstein – Ausdruck",z:"Herz (Gefühl)",t:"Bernstein ist die Farbe des Ausdrucks: Kreativität, Kommunikation, Lebensfreude. Hier will etwas gesehen und geteilt werden. Die Kehrseite: die Sorge, nur für das gemocht zu werden, was man zeigt.",q:["Was zeigst du der Welt – und was hältst du zurück?","Wann warst du zuletzt kreativ, ohne dass es jemand sehen sollte?","Welche Anerkennung suchst du – und von wem eigentlich?"]},
-4:{c:"#e8c228",n:"Gelb – Form",z:"Herz (Gefühl)",t:"Gelb ist die Farbe der Form: Ordnung, Verlässlichkeit, Fundament. Hier entsteht Sicherheit durch Struktur. Die Kehrseite: Gefühle in Regeln zu übersetzen, statt sie zu fühlen.",q:["Welche Struktur in deinem Leben trägt dich – und welche hält dich fest?","Was passiert in dir, wenn ein Plan nicht aufgeht?","Wofür arbeitest du so hart – und was willst du damit eigentlich fühlen?"]},
-5:{c:"#6fae3a",n:"Grün – Bewegung",z:"Kopf (Verstand)",t:"Grün ist die Farbe der Bewegung: Neugier, Freiheit, Wandel. Hier will alles erkundet und erfahren werden. Die Kehrseite: weiterzuziehen, bevor etwas wirklich tief werden kann.",q:["Wovor läufst du weg, wenn du Neues suchst?","Was würde Tiefe in deinem Leben bedeuten – statt noch mehr Weite?","Welche Verpflichtung könnte dich freier machen statt enger?"]},
-6:{c:"#1fa3a3",n:"Türkis – Verantwortung",z:"Kopf (Verstand)",t:"Türkis ist die Farbe der Fürsorge mit Verstand: Verantwortung, Gerechtigkeit, Harmonie im System. Hier wird für andere mitgedacht. Die Kehrseite: die Last, für alles zuständig zu sein.",q:["Für wen trägst du Verantwortung, die eigentlich nicht deine ist?","Was würde passieren, wenn du einmal nicht perfekt vorsorgst?","Wem vertraust du wirklich – und warum?"]},
-7:{c:"#2e6fd8",n:"Blau – Tiefe",z:"Kopf (Verstand)",t:"Blau ist die Farbe der Tiefe: Analyse, Erkenntnis, Suche nach Wahrheit. Hier wird verstanden, bevor gehandelt wird. Die Kehrseite: im Denken zu bleiben, wo das Erleben wartet.",q:["Was hast du längst verstanden, aber noch nicht gelebt?","Wo nutzt du Wissen als Schutz vor Nähe?","Welche Frage stellst du dir seit Jahren – und was hält dich von der Antwort ab?"]},
-8:{c:"#3b3fb0",n:"Indigo – Kraft",z:"Bauch (Instinkt)",t:"Indigo ist die Farbe der Kraft: Durchsetzung, Fülle, Gestaltung in der materiellen Welt. Hier wird Wirkung erzeugt. Die Kehrseite: Stärke zu zeigen, wo Verletzlichkeit gefragt wäre.",q:["Wo setzt du Kraft ein, wo Weichheit mehr bewirken würde?","Was bedeutet Erfolg für dich – jenseits dessen, was man sehen kann?","Wem zeigst du, dass du auch verletzlich bist?"]},
-9:{c:"#8a3fd0",n:"Violett – Einheit",z:"Bauch (Instinkt)",t:"Violett ist die Farbe der Vollendung: Mitgefühl, Weitblick, Verbundenheit mit dem Ganzen. Hier schließt sich der Kreis zum Rot – Ende und Neubeginn zugleich. Die Kehrseite: sich für das Große aufzulösen und das Eigene zu vergessen.",q:["Was musst du loslassen, damit etwas Neues beginnen kann?","Wo gibst du dich für das Ganze auf – und was fehlt dir dabei?","Was bedeutet „all I are we“ für dich ganz konkret im Alltag?"]}
+1:{c:"#e32420",n:"Rot – Impuls",z:"Instinkt",t:"Rot ist die Farbe des Anfangs. Hier sitzt die Kraft, etwas Eigenes in die Welt zu bringen, unabhängig zu sein und voranzugehen. Die Kehrseite: der Drang, alles allein schaffen zu müssen.",q:["Wo gehst du voran, obwohl du dir eigentlich Begleitung wünschst?","Was würdest du beginnen, wenn du nicht der oder die Erste sein müsstest?","Wann hast du zuletzt um Hilfe gebeten – und wie hat es sich angefühlt?"]},
+2:{c:"#f07d16",n:"Orange – Begegnung",z:"Gefühl",t:"Orange ist die Farbe des Dazwischen: Ich, Du, Wir. Hier liegt ein feines Gespür für andere, für Harmonie und Zusammenarbeit. Die Kehrseite: sich selbst im Anderen zu verlieren.",q:["Wo spürst du, was andere brauchen – aber nicht, was du selbst brauchst?","Welchen Konflikt vermeidest du gerade, um den Frieden zu wahren?","Wer wärst du in einer Beziehung, in der du nichts ausgleichen musst?"]},
+3:{c:"#f6b500",n:"Bernstein – Ausdruck",z:"Gefühl",t:"Bernstein ist die Farbe des Ausdrucks: Kreativität, Kommunikation, Lebensfreude. Hier will etwas gesehen und geteilt werden. Die Kehrseite: die Sorge, nur für das gemocht zu werden, was man zeigt.",q:["Was zeigst du der Welt – und was hältst du zurück?","Wann warst du zuletzt kreativ, ohne dass es jemand sehen sollte?","Welche Anerkennung suchst du – und von wem eigentlich?"]},
+4:{c:"#f8dc1e",n:"Gelb – Form",z:"Gefühl",t:"Gelb ist die Farbe der Form: Ordnung, Verlässlichkeit, Fundament. Hier entsteht Sicherheit durch Struktur. Die Kehrseite: Gefühle in Regeln zu übersetzen, statt sie zu fühlen.",q:["Welche Struktur in deinem Leben trägt dich – und welche hält dich fest?","Was passiert in dir, wenn ein Plan nicht aufgeht?","Wofür arbeitest du so hart – und was willst du damit eigentlich fühlen?"]},
+5:{c:"#41ad42",n:"Grün – Bewegung",z:"Mental",t:"Grün ist die Farbe der Bewegung: Neugier, Freiheit, Wandel. Hier will alles erkundet und erfahren werden. Die Kehrseite: weiterzuziehen, bevor etwas wirklich tief werden kann.",q:["Wovor läufst du weg, wenn du Neues suchst?","Was würde Tiefe in deinem Leben bedeuten – statt noch mehr Weite?","Welche Verpflichtung könnte dich freier machen statt enger?"]},
+6:{c:"#16a9cb",n:"Cyan – Verantwortung",z:"Mental",t:"Cyan ist die Farbe der Fürsorge mit Verstand: Verantwortung, Gerechtigkeit, Harmonie im System. Hier wird für andere mitgedacht. Die Kehrseite: die Last, für alles zuständig zu sein.",q:["Für wen trägst du Verantwortung, die eigentlich nicht deine ist?","Was würde passieren, wenn du einmal nicht perfekt vorsorgst?","Wem vertraust du wirklich – und warum?"]},
+7:{c:"#2254c5",n:"Blau – Tiefe",z:"Mental",t:"Blau ist die Farbe der Tiefe: Analyse, Erkenntnis, Suche nach Wahrheit. Hier wird verstanden, bevor gehandelt wird. Die Kehrseite: im Denken zu bleiben, wo das Erleben wartet.",q:["Was hast du längst verstanden, aber noch nicht gelebt?","Wo nutzt du Wissen als Schutz vor Nähe?","Welche Frage stellst du dir seit Jahren – und was hält dich von der Antwort ab?"]},
+8:{c:"#6b30bf",n:"Violett – Kraft",z:"Instinkt",t:"Violett ist die Farbe der Kraft: Durchsetzung, Fülle, Gestaltung in der materiellen Welt. Hier wird Wirkung erzeugt. Die Kehrseite: Stärke zu zeigen, wo Verletzlichkeit gefragt wäre.",q:["Wo setzt du Kraft ein, wo Weichheit mehr bewirken würde?","Was bedeutet Erfolg für dich – jenseits dessen, was man sehen kann?","Wem zeigst du, dass du auch verletzlich bist?"]},
+9:{c:"#c4278f",n:"Magenta – Einheit",z:"Instinkt",t:"Magenta ist die Farbe der Vollendung: Mitgefühl, Weitblick, Verbundenheit mit dem Ganzen. Hier schließt sich der Kreis zum Rot – Ende und Neubeginn zugleich. Die Kehrseite: sich für das Große aufzulösen und das Eigene zu vergessen.",q:["Was musst du loslassen, damit etwas Neues beginnen kann?","Wo gibst du dich für das Ganze auf – und was fehlt dir dabei?","Was bedeutet „all I are we“ für dich ganz konkret im Alltag?"]}
 };
 const P={1:'Form',4:'Form',7:'Form',2:'Fluss',5:'Fluss',8:'Fluss',3:'Feld',6:'Feld',9:'Feld'};
 const M={11:"Meisterzahl 11 – die Grundfarbe in erhöhter Intensität: Intuition und Inspiration.",22:"Meisterzahl 22 – die Grundfarbe in erhöhter Intensität: der Baumeister, der Visionen Form gibt.",33:"Meisterzahl 33 – die Grundfarbe in erhöhter Intensität: dienende Liebe und Lehre."};
@@ -164,5 +181,6 @@ document.getElementById("go").addEventListener("click",()=>{
  const r=document.getElementById("result");r.style.display="block";r.scrollIntoView({behavior:"smooth"});
 });
 </script>
+<script src="contact.js" defer></script>
 </body>
 </html>
