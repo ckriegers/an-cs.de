@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dein Farbcode – kostenlos in 30 Sekunden | an-cs</title>
-<meta name="description" content="Welche Farbe hat deine Persönlichkeit? Berechne kostenlos deinen Farbcode aus Numerologie und Astrologie – und entdecke, welches Zentrum dich antreibt.">
+<title>Dein Farbcode: kostenlos in 30 Sekunden | an-cs</title>
+<meta name="description" content="Welche Farbe hat deine Persönlichkeit? Berechne kostenlos deinen Farbcode aus Numerologie und Astrologie und entdecke, welches Zentrum dich antreibt.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="icon" href="img/logo-mark.png" type="image/png">
 <link rel="alternate" hreflang="en" href="en/colour-code.html">
@@ -15,7 +15,7 @@
 <header><div class="wrap"><nav>
   <a class="logo" href="index.html"><img src="img/logo-mark.svg" alt="">an<span>·</span>cs</a>
   <input type="checkbox" id="nt" class="nt" aria-hidden="true">
-  <ul class="menu"><li><a href="index.html">Colourology</a></li><li><a href="index.html#angebote">Angebote</a></li><li><a href="ueber-mich.html">Über mich</a></li><li><a href="farbcode.html" class="cta">Dein Farbcode</a></li></ul>
+  <ul class="menu"><li><a href="index.html">Colourology</a></li><li><a href="angebote.html">Angebote</a></li><li><a href="ueber-mich.html">Über mich</a></li><li><a href="farbcode.html" class="cta">Dein Farbcode</a></li></ul>
   <a class="lang" href="en/colour-code.html" hreflang="en" title="English version">EN</a>
   <label for="nt" class="burger" aria-label="Menü"><span></span><span></span><span></span></label>
 </nav></div></header>
@@ -25,7 +25,7 @@
   <div class="wrap">
     <div class="motto">Kostenlos · 30 Sekunden · ohne Anmeldung</div>
     <h1>Welche Farbe hat deine <em>Brille</em>?</h1>
-    <p>Jeder Mensch betrachtet das Leben durch eine eigene Tönung. Gib dein Geburtsdatum ein und entdecke deinen Code, deine Grundfarbe, dein Zentrum und deine Ebene – und die Fragen, die genau jetzt zu dir passen.</p>
+    <p>Jeder Mensch betrachtet das Leben durch eine eigene Tönung. Gib dein Geburtsdatum ein und entdecke deinen Code, deine Grundfarbe, dein Zentrum und deine Ebene und die Fragen, die genau jetzt zu dir passen.</p>
 
     <div class="calc" id="rechner">
       <label for="gd">Dein Geburtsdatum</label>
@@ -39,24 +39,29 @@
 <section id="result" style="padding-top:0">
   <div class="wrap">
     <div class="res-head">
-      <div class="orb" id="orb"></div>
+      <div class="stage" id="stage"><div class="bub inf" id="b-inf"><span></span></div><div class="bub fin" id="b-fin"><span></span></div></div>
+      <p class="stage-cap" id="stage-cap"></p>
       <div class="kicker">Dein Farbfeld</div>
       <h3 id="r-title"></h3>
       <div class="chips" id="r-chips"></div>
       <p class="calcway" id="r-way"></p>
+      <div class="kicker" style="margin-top:6px">Korrelationen</div>
+      <div class="corr" id="r-corr"></div>
     </div>
     <div class="card">
       <p id="r-text" style="color:var(--ink);font-size:1.05rem"></p>
+      <div class="impulse" id="r-imp"><div class="kicker">Anregung</div><div id="r-imp-t"></div></div>
+      <div class="rare" id="r-rare"><p>Schön, dass es Dich gibt. Auch schön, dass du da bist. Numerologisch gesehen ist deine Perspektive rar. Für Fragen schreib mich gern persönlich an. Ich freue mich, wenn Wir im Kontakt stehen.</p><button class="btn" type="button" onclick="document.querySelector('.cw-btn').click()">Schreib mir</button></div>
       <h3 style="margin-top:26px;font-size:1.2rem">Drei Fragen an dich</h3>
       <ul class="qs" id="r-qs"></ul>
-      <p style="font-size:.9rem;color:var(--muted)">Lies die Fragen langsam. Bei welcher spürst du eine Reaktion – Zustimmung, Widerstand oder ein leises „Hm“? Genau dort beginnt die Arbeit.</p>
+      <p style="font-size:.9rem;color:var(--muted)">Lies die Fragen langsam. Bei welcher spürst du eine Reaktion: Zustimmung, Widerstand oder ein leises „Hm“? Genau dort beginnt die Arbeit.</p>
     </div>
 
     <div class="locked">
       <h4>Das ist die Grundfarbe. Noch nicht das Spektrum.</h4>
       <p style="color:var(--muted);margin-bottom:12px">Was dein Code allein noch nicht verrät:</p>
       <ul>
-        <li>Was die einzelnen Stufen deines Codes erzählen – und wo sie einander widersprechen</li>
+        <li>Was die einzelnen Stufen deines Codes erzählen und wo sie einander widersprechen</li>
         <li>Welches Gepäck Menschen mit deinem Code typischerweise tragen</li>
         <li>Die Tönung deiner Brille: die astrologische Konstellation deiner Geburt</li>
       </ul>
@@ -72,9 +77,9 @@
     <div class="center"><div class="kicker">Stimmen</div></div>
     <div class="testi">
       <div class="qmark">“</div>
-      <p class="hl">„Das hat mich tatsächlich wieder ein Stück zum Nachdenken gebracht – ins Positive, wie mein Weg jetzt weitergeht.“</p>
+      <p class="hl">„Das hat mich tatsächlich wieder ein Stück zum Nachdenken gebracht, ins Positive, wie mein Weg jetzt weitergeht.“</p>
       <div class="full">
-      <p>„Ich fand, das hast du mega geil gemacht. Es ist sehr interessant gewesen, wie du die Nummern beschrieben hast – welche Zahl für was bestimmt ist. Ich habe ja auch schon viel gewusst, aber auch einige Dinge, die du mir erzählt hast, beziehungsweise sehr viele Dinge, die ich nicht wusste, welche einzelnen Nummern das beinhalten und was die dir sagen und so weiter.</p>
+      <p>„Ich fand, das hast du mega geil gemacht. Es ist sehr interessant gewesen, wie du die Nummern beschrieben hast, welche Zahl für was bestimmt ist. Ich habe ja auch schon viel gewusst, aber auch einige Dinge, die du mir erzählt hast, beziehungsweise sehr viele Dinge, die ich nicht wusste, welche einzelnen Nummern das beinhalten und was die dir sagen und so weiter.</p>
       <p>Das hat mich tatsächlich wieder ein Stück zum Nachdenken gebracht, ins Positive, wie mein Weg jetzt weitergeht, weil man merkt, dass das, was meine Bestimmung ist, auch wiederum darauf zutrifft, was du mir gesagt hast.</p>
       <p>Ich bin auch froh, dass ich dich als Mensch jetzt kennengelernt habe, und ich hoffe, dass wir uns bald mal persönlich kennenlernen.“</p>
       </div>
@@ -90,12 +95,12 @@
     <div class="center">
       <div class="kicker">Der nächste Schritt</div>
       <h2>Das kostenlose Farbcode-Gespräch</h2>
-      <p class="lead">15 Minuten, live per Video. Wir schauen gemeinsam auf deinen Farbcode – und darauf, was er über deine aktuelle Situation erzählt.</p>
+      <p class="lead">15 Minuten, live per Video. Wir schauen gemeinsam auf deinen Farbcode und darauf, was er über deine aktuelle Situation erzählt.</p>
     </div>
     <div class="grid">
-      <div class="card"><div class="num">1</div><h3>Deine Struktur, gedeutet</h3><p>Wir lesen deinen Code Schicht für Schicht – und schauen, was deiner Kodierung zugrunde liegt.</p></div>
-      <div class="card"><div class="num">2</div><h3>Was deiner Farbe zugrunde liegt</h3><p>Woher deine Grundfarbe kommt und wie sie sich zeigt – in Entscheidungen, Beziehungen und Konflikten.</p></div>
-      <div class="card"><div class="num">3</div><h3>Ein klarer nächster Schritt</h3><p>Du gehst mit einer konkreten Frage oder Erkenntnis raus, die du sofort nutzen kannst – ob wir weiterarbeiten oder nicht.</p></div>
+      <div class="card"><div class="num">1</div><h3>Deine Struktur, gedeutet</h3><p>Wir lesen deinen Code Schicht für Schicht und schauen, was deiner Kodierung zugrunde liegt.</p></div>
+      <div class="card"><div class="num">2</div><h3>Was deiner Farbe zugrunde liegt</h3><p>Woher deine Grundfarbe kommt und wie sie sich zeigt, in Entscheidungen, Beziehungen und Konflikten.</p></div>
+      <div class="card"><div class="num">3</div><h3>Ein klarer nächster Schritt</h3><p>Du gehst mit einer konkreten Frage oder Erkenntnis raus, die du sofort nutzen kannst, ob wir weiterarbeiten oder nicht.</p></div>
     </div>
     <div class="center" style="margin-top:44px">
       <a class="btn big" id="mailcta" href="mailto:hello@an-cs.de?subject=Mein%20kostenloses%20Farbcode-Gespr%C3%A4ch">Jetzt Gespräch anfragen</a>
@@ -110,7 +115,7 @@
     <div>
       <div class="kicker">Wer dir gegenübersitzt</div>
       <h2>Ein Biologe, der versucht hat, die Zahlen zu widerlegen</h2>
-      <p class="lead">Ich habe Biologie studiert, weil ich verstehen wollte, wie ein Baum lebt – und dabei gelernt, dass nichts für sich allein existiert. Als mir die Numerologie begegnete, war ich skeptisch und versuchte jahrelang, ihre Muster zu widerlegen. Aus Skepsis wurde Staunen.</p>
+      <p class="lead">Ich habe Biologie studiert, weil ich verstehen wollte, wie ein Baum lebt und dabei gelernt, dass nichts für sich allein existiert. Als mir die Numerologie begegnete, war ich skeptisch und versuchte jahrelang, ihre Muster zu widerlegen. Aus Skepsis wurde Staunen.</p>
       <p class="lead">Deshalb mache ich das Erstgespräch kostenlos: Du sollst nichts glauben, sondern selbst erleben, ob du dich wiedererkennst.</p>
       <a href="ueber-mich.html">Mehr über mich →</a>
     </div>
@@ -121,9 +126,9 @@
   <div class="wrap narrow">
     <div class="kicker">Vielleicht fragst du dich …</div>
     <h2>Bevor du schreibst</h2>
-    <details><summary>„Ist das nicht nur ein verstecktes Verkaufsgespräch?“</summary><p>Nein. Die 15 Minuten gehören dir und deinem Farbcode. Wenn du danach mehr willst, sag es mir. Wenn nicht, ist das völlig in Ordnung – du gehst trotzdem mit einer Erkenntnis raus.</p></details>
+    <details><summary>„Ist das nicht nur ein verstecktes Verkaufsgespräch?“</summary><p>Nein. Die 15 Minuten gehören dir und deinem Farbcode. Wenn du danach mehr willst, sag es mir. Wenn nicht, ist das völlig in Ordnung, du gehst trotzdem mit einer Erkenntnis raus.</p></details>
     <details><summary>„Ich glaube eigentlich nicht an so etwas.“</summary><p>Musst du auch nicht. Betrachte es als Experiment: Du prüfst, was du wiedererkennst, und verwirfst den Rest. Kritische Menschen sind mir die liebsten Gesprächspartner.</p></details>
-    <details><summary>„Was brauche ich für das Gespräch?“</summary><p>Dein Geburtsdatum, 15 Minuten Ruhe und eine Videoverbindung. Wenn du Geburtszeit und -ort kennst, bring sie gern mit – ebenso die Quersummen deiner Eltern und Geschwister.</p></details>
+    <details><summary>„Was brauche ich für das Gespräch?“</summary><p>Dein Geburtsdatum, 15 Minuten Ruhe und eine Videoverbindung. Wenn du Geburtszeit und -ort kennst, bring sie gern mit, ebenso die Quersummen deiner Eltern und Geschwister.</p></details>
   </div>
 </section>
 
@@ -136,7 +141,7 @@
 </section>
 
 <section style="padding:40px 0">
-  <div class="wrap"><p class="note">Der Farbcode ist ein symbolisches Reflexionswerkzeug auf Basis von Numerologie und Astrologie – keine wissenschaftlich validierte Persönlichkeitsdiagnostik und keine Heilbehandlung.</p></div>
+  <div class="wrap"><p class="note">Der Farbcode ist ein symbolisches Reflexionswerkzeug auf Basis von Numerologie und Astrologie, keine wissenschaftlich validierte Persönlichkeitsdiagnostik und keine Heilbehandlung.</p></div>
 </section>
 </main>
 
@@ -147,18 +152,20 @@
 
 <script>
 const F={
-1:{c:"#e32420",n:"Rot – Impuls",z:"Instinkt",t:"Rot ist die Farbe des Anfangs. Hier sitzt die Kraft, etwas Eigenes in die Welt zu bringen, unabhängig zu sein und voranzugehen. Die Kehrseite: der Drang, alles allein schaffen zu müssen.",q:["Wo gehst du voran, obwohl du dir eigentlich Begleitung wünschst?","Was würdest du beginnen, wenn du nicht der oder die Erste sein müsstest?","Wann hast du zuletzt um Hilfe gebeten – und wie hat es sich angefühlt?"]},
-2:{c:"#f07d16",n:"Orange – Begegnung",z:"Gefühl",t:"Orange ist die Farbe des Dazwischen: Ich, Du, Wir. Hier liegt ein feines Gespür für andere, für Harmonie und Zusammenarbeit. Die Kehrseite: sich selbst im Anderen zu verlieren.",q:["Wo spürst du, was andere brauchen – aber nicht, was du selbst brauchst?","Welchen Konflikt vermeidest du gerade, um den Frieden zu wahren?","Wer wärst du in einer Beziehung, in der du nichts ausgleichen musst?"]},
-3:{c:"#f6b500",n:"Bernstein – Ausdruck",z:"Gefühl",t:"Bernstein ist die Farbe des Ausdrucks: Kreativität, Kommunikation, Lebensfreude. Hier will etwas gesehen und geteilt werden. Die Kehrseite: die Sorge, nur für das gemocht zu werden, was man zeigt.",q:["Was zeigst du der Welt – und was hältst du zurück?","Wann warst du zuletzt kreativ, ohne dass es jemand sehen sollte?","Welche Anerkennung suchst du – und von wem eigentlich?"]},
-4:{c:"#f8dc1e",n:"Gelb – Form",z:"Gefühl",t:"Gelb ist die Farbe der Form: Ordnung, Verlässlichkeit, Fundament. Hier entsteht Sicherheit durch Struktur. Die Kehrseite: Gefühle in Regeln zu übersetzen, statt sie zu fühlen.",q:["Welche Struktur in deinem Leben trägt dich – und welche hält dich fest?","Was passiert in dir, wenn ein Plan nicht aufgeht?","Wofür arbeitest du so hart – und was willst du damit eigentlich fühlen?"]},
-5:{c:"#41ad42",n:"Grün – Bewegung",z:"Mental",t:"Grün ist die Farbe der Bewegung: Neugier, Freiheit, Wandel. Hier will alles erkundet und erfahren werden. Die Kehrseite: weiterzuziehen, bevor etwas wirklich tief werden kann.",q:["Wovor läufst du weg, wenn du Neues suchst?","Was würde Tiefe in deinem Leben bedeuten – statt noch mehr Weite?","Welche Verpflichtung könnte dich freier machen statt enger?"]},
-6:{c:"#16a9cb",n:"Cyan – Verantwortung",z:"Mental",t:"Cyan ist die Farbe der Fürsorge mit Verstand: Verantwortung, Gerechtigkeit, Harmonie im System. Hier wird für andere mitgedacht. Die Kehrseite: die Last, für alles zuständig zu sein.",q:["Für wen trägst du Verantwortung, die eigentlich nicht deine ist?","Was würde passieren, wenn du einmal nicht perfekt vorsorgst?","Wem vertraust du wirklich – und warum?"]},
-7:{c:"#2254c5",n:"Blau – Tiefe",z:"Mental",t:"Blau ist die Farbe der Tiefe: Analyse, Erkenntnis, Suche nach Wahrheit. Hier wird verstanden, bevor gehandelt wird. Die Kehrseite: im Denken zu bleiben, wo das Erleben wartet.",q:["Was hast du längst verstanden, aber noch nicht gelebt?","Wo nutzt du Wissen als Schutz vor Nähe?","Welche Frage stellst du dir seit Jahren – und was hält dich von der Antwort ab?"]},
-8:{c:"#6b30bf",n:"Violett – Kraft",z:"Instinkt",t:"Violett ist die Farbe der Kraft: Durchsetzung, Fülle, Gestaltung in der materiellen Welt. Hier wird Wirkung erzeugt. Die Kehrseite: Stärke zu zeigen, wo Verletzlichkeit gefragt wäre.",q:["Wo setzt du Kraft ein, wo Weichheit mehr bewirken würde?","Was bedeutet Erfolg für dich – jenseits dessen, was man sehen kann?","Wem zeigst du, dass du auch verletzlich bist?"]},
-9:{c:"#c4278f",n:"Magenta – Einheit",z:"Instinkt",t:"Magenta ist die Farbe der Vollendung: Mitgefühl, Weitblick, Verbundenheit mit dem Ganzen. Hier schließt sich der Kreis zum Rot – Ende und Neubeginn zugleich. Die Kehrseite: sich für das Große aufzulösen und das Eigene zu vergessen.",q:["Was musst du loslassen, damit etwas Neues beginnen kann?","Wo gibst du dich für das Ganze auf – und was fehlt dir dabei?","Was bedeutet „all I are we“ für dich ganz konkret im Alltag?"]}
+1:{c:"#C4103F",n:"Tiefrot · Impuls",z:"Instinkt",t:"Tiefrot ist die Farbe des Anfangs. Hier sitzt die Kraft, etwas Eigenes in die Welt zu bringen, unabhängig zu sein und voranzugehen. Die Kehrseite: der Drang, alles allein schaffen zu müssen.",q:["Wo gehst du voran, obwohl du dir eigentlich Begleitung wünschst?","Was würdest du beginnen, wenn du nicht der oder die Erste sein müsstest?","Wann hast du zuletzt um Hilfe gebeten und wie hat es sich angefühlt?"]},
+2:{c:"#E0142C",n:"Rot · Begegnung",z:"Gefühl",t:"Rot ist die Farbe des Dazwischen: Ich, Du, Wir. Hier liegt ein feines Gespür für andere, für Harmonie und Zusammenarbeit. Die Kehrseite: sich selbst im Anderen zu verlieren.",q:["Wo spürst du, was andere brauchen, aber nicht, was du selbst brauchst?","Welchen Konflikt vermeidest du gerade, um den Frieden zu wahren?","Wer wärst du in einer Beziehung, in der du nichts ausgleichen musst?"]},
+3:{c:"#F5481F",n:"Orange · Ausdruck",z:"Gefühl",t:"Orange ist die Farbe des Ausdrucks: Kreativität, Kommunikation, Lebensfreude. Hier will etwas gesehen und geteilt werden. Die Kehrseite: die Sorge, nur für das gemocht zu werden, was man zeigt.",q:["Was zeigst du der Welt und was hältst du zurück?","Wann warst du zuletzt kreativ, ohne dass es jemand sehen sollte?","Welche Anerkennung suchst du und von wem eigentlich?"]},
+4:{c:"#FFB700",n:"Gelb · Form",z:"Gefühl",t:"Gelb ist die Farbe der Form: Ordnung, Verlässlichkeit, Fundament. Hier entsteht Sicherheit durch Struktur. Die Kehrseite: Gefühle in Regeln zu übersetzen, statt sie zu fühlen.",q:["Welche Struktur in deinem Leben trägt dich und welche hält dich fest?","Was passiert in dir, wenn ein Plan nicht aufgeht?","Wofür arbeitest du so hart und was willst du damit eigentlich fühlen?"]},
+5:{c:"#1FC86A",n:"Grün · Bewegung",z:"Mental",t:"Grün ist die Farbe der Bewegung: Neugier, Freiheit, Wandel. Hier will alles erkundet und erfahren werden. Die Kehrseite: weiterzuziehen, bevor etwas wirklich tief werden kann.",q:["Wovor läufst du weg, wenn du Neues suchst?","Was würde Tiefe in deinem Leben bedeuten, statt noch mehr Weite?","Welche Verpflichtung könnte dich freier machen statt enger?"]},
+6:{c:"#00C2B2",n:"Türkis · Verantwortung",z:"Mental",t:"Türkis ist die Farbe der Fürsorge mit Verstand: Verantwortung, Gerechtigkeit, Harmonie im System. Hier wird für andere mitgedacht. Die Kehrseite: die Last, für alles zuständig zu sein.",q:["Für wen trägst du Verantwortung, die eigentlich nicht deine ist?","Was würde passieren, wenn du einmal nicht perfekt vorsorgst?","Wem vertraust du wirklich und warum?"]},
+7:{c:"#4B2BE0",n:"Blau · Tiefe",z:"Mental",t:"Blau ist die Farbe der Tiefe: Analyse, Erkenntnis, Suche nach Wahrheit. Hier wird verstanden, bevor gehandelt wird. Die Kehrseite: im Denken zu bleiben, wo das Erleben wartet.",q:["Was hast du längst verstanden, aber noch nicht gelebt?","Wo nutzt du Wissen als Schutz vor Nähe?","Welche Frage stellst du dir seit Jahren und was hält dich von der Antwort ab?"]},
+8:{c:"#6E1BC2",n:"Violett · Kraft",z:"Instinkt",t:"Violett ist die Farbe der Kraft: Durchsetzung, Fülle, Gestaltung in der materiellen Welt. Hier wird Wirkung erzeugt. Die Kehrseite: Stärke zu zeigen, wo Verletzlichkeit gefragt wäre.",q:["Wo setzt du Kraft ein, wo Weichheit mehr bewirken würde?","Was bedeutet Erfolg für dich, jenseits dessen, was man sehen kann?","Wem zeigst du, dass du auch verletzlich bist?"]},
+9:{c:"#A0168C",n:"Magenta · Einheit",z:"Instinkt",t:"Magenta ist die Farbe der Vollendung: Mitgefühl, Weitblick, Verbundenheit mit dem Ganzen. Hier schließt sich der Kreis zum Rot: Ende und Neubeginn zugleich. Die Kehrseite: sich für das Große aufzulösen und das Eigene zu vergessen.",q:["Was musst du loslassen, damit etwas Neues beginnen kann?","Wo gibst du dich für das Ganze auf und was fehlt dir dabei?","Was bedeutet „all I are we“ für dich ganz konkret im Alltag?"]}
 };
+const K={"1": "Kreativität", "2": "Balancierte Zusammenarbeit", "3": "Expression", "4": "Stabile Entwicklung", "5": "Freiheit", "6": "Mut zur Vision", "7": "Vertrauen", "8": "Autorität", "9": "Integrität"};
+const A={"1": "SPRICH deine Perspektive aus, um in dir selbst integriert zu sein und zu dem Impuls zu werden, der du sein sollst. Sei nicht so hart zu dir, so würdest du mit deinem Kind auch nicht umgehen. Ein Fehler ist kein Fehler.", "2": "Beginne, dich selbst zu LIEBEN, in Hingabe und Demut, so wie du deine lieben Freunde liebst. Halte diese zarte Balance. Setze Grenzen, nicht um jemanden fernzuhalten, sondern um deinen Raum zu wahren. Du bist es wert.", "3": "Sei die KREATIVE Kraft, die du als feinfühliges Wesen sein sollst. Sei dankbar für alles. Auch die Enttäuschung ist nur das Ende einer Täuschung.", "4": "Es gibt IMMER eine helle Seite, auch wenn sie verborgen ist. Jeder kleine Schritt ist wichtig. Nimm dir Zeit, du bist nicht in Eile. Wechsle einfach die Perspektive und bring Verstand und Gefühl ins Gleichgewicht. Es gibt nur das JETZT, du kannst dich immer entscheiden.", "5": "Du hast ALLE ZEIT der Welt, um Gefühle zu fühlen und zu lernen. Es wird nie zu spät sein. Sei echt und schärfe deinen Fokus durch Disziplin, sammle Wissen und male dir deine Freiheit aus.", "6": "Finde deinen WAHREN Glauben, das größere Bild. Dann wird Akzeptanz mit dir sein. Oder genieße die Angst zumindest als spielerische Herausforderin. Mut ist der Schlüssel.", "7": "VERTRAUE dir selbst und finde das Vertrauen in andere Bewusstseine. Ich lade dich zu der Möglichkeit ein, dass Bewusstsein sich in jedem Moment des Jetzt unmittelbar selbst erschafft. Du kannst alles verändern. Sei energetisch offen für dein Glück.", "8": "Bringst du mit all deiner Kraft und Autorität LICHT in die Welt und zu den Menschen?", "9": "Du bist Einheit und Liebe, und DU BIST nicht allein. Du heilst deine Umgebung mit deiner Weisheit. Bitte komm ins Handeln, ins Erschaffen.", "10": "Sei dir bewusst, dass du umgebende Energien sehr intensiv spiegelst."};
 const P={1:'Form',4:'Form',7:'Form',2:'Fluss',5:'Fluss',8:'Fluss',3:'Feld',6:'Feld',9:'Feld'};
-const M={11:"Meisterzahl 11 – die Grundfarbe in erhöhter Intensität: Intuition und Inspiration.",22:"Meisterzahl 22 – die Grundfarbe in erhöhter Intensität: der Baumeister, der Visionen Form gibt.",33:"Meisterzahl 33 – die Grundfarbe in erhöhter Intensität: dienende Liebe und Lehre."};
+const M={11:"Meisterzahl 11: die Grundfarbe in erhöhter Intensität, Intuition und Inspiration.",22:"Meisterzahl 22: die Grundfarbe in erhöhter Intensität, der Baumeister, der Visionen Form gibt.",33:"Meisterzahl 33: die Grundfarbe in erhöhter Intensität, dienende Liebe und Lehre."};
 function qs(n){return String(n).split("").reduce((a,b)=>a+ +b,0)}
 function red(n,keep){while(n>9&&!(keep&&(n===11||n===22||n===33)))n=qs(n);return n}
 function sun(m,d){const s=[["Steinbock","Erde",1,19],["Wassermann","Luft",2,18],["Fische","Wasser",3,20],["Widder","Feuer",4,19],["Stier","Erde",5,20],["Zwillinge","Luft",6,20],["Krebs","Wasser",7,22],["Löwe","Feuer",8,22],["Jungfrau","Erde",9,22],["Waage","Luft",10,22],["Skorpion","Wasser",11,21],["Schütze","Feuer",12,21]];
@@ -170,7 +177,17 @@ document.getElementById("go").addEventListener("click",()=>{
  const base=c;const lz=chain.find(x=>x===11||x===22||x===33)||base;const f=F[base];
  const s=sun(m,d);const ny=new Date().getMonth()===11?new Date().getFullYear()+1:new Date().getFullYear();
  const py=red(qs(""+d+m+ny),false);
- document.getElementById("orb").style.background=`radial-gradient(circle at 35% 35%,#fff8,${f.c} 45%,${f.c})`;
+ const inner=chain.length>1?chain[0]%10:0;
+ const st=document.getElementById("stage");st.classList.remove("go");void st.offsetWidth;
+ const bub=(el,n)=>{const col=F[n].c;el.style.background=`radial-gradient(circle at 38% 34%,rgba(255,255,255,.7),${col} 38%,${col}cc 58%,${col}00 72%)`;el.querySelector("span").textContent=n};
+ bub(document.getElementById("b-fin"),base);
+ if(inner>0){bub(document.getElementById("b-inf"),inner);st.classList.remove("single")}else st.classList.add("single");
+ st.classList.add("go");
+ document.getElementById("stage-cap").textContent=inner>0?`Einfluss ${inner} · ${F[inner].n.split(" · ")[0]}   →   Kern ${base} · ${F[base].n.split(" · ")[0]}`:`Kern ${base} · ${F[base].n.split(" · ")[0]}`;
+ const cs=[...new Set([inner,base].filter(x=>x>0))];
+ document.getElementById("r-corr").innerHTML=cs.map(n=>`<span><i style="background:${F[n].c}"></i>${n} · ${K[n]}</span>`).join("");
+ document.getElementById("r-imp-t").innerHTML=`<p>${A[base]}</p>`+(chain.includes(10)?`<p>${A[10]}</p>`:"");
+ const q0=chain[0];document.getElementById("r-rare").style.display=((q0>=4&&q0<=10)||(q0>=41&&q0<=48))?"block":"none";
  document.getElementById("r-title").textContent=f.n;
  document.getElementById("r-chips").innerHTML=`<span class="chip">Code ${chain.join(' / ')}</span><span class="chip">Zentrum: ${f.z}</span><span class="chip">Ebene: ${P[base]}</span><span class="chip">Sonne in ${s[0]} · ${s[1]}</span>`;
  const dg=(String(d).padStart(2,"0")+String(m).padStart(2,"0")+y).split("");let way=dg.join(" + ")+" = "+chain[0];for(let i=1;i<chain.length;i++){way+="  →  "+String(chain[i-1]).split("").join(" + ")+" = "+chain[i]}
